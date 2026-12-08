@@ -294,6 +294,34 @@ body {
 
 .cloud-topbar h1 { margin: 0; color: var(--navy); font-size: 21px; }
 
+.cloud-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cloud-subject-switch {
+  padding: 8px 12px;
+  border: 1px solid #c9dcef;
+  border-radius: 999px;
+  color: #23689a;
+  background: #e9f5fc;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.cloud-subject-switch:hover {
+  border-color: #8fb9d7;
+  background: #dff0fa;
+}
+
+.cloud-subject-switch:focus-visible {
+  outline: 3px solid #8fb9d7;
+  outline-offset: 2px;
+}
+
 .cloud-profile {
   padding: 8px 12px;
   border: 1px solid var(--line);
@@ -381,4 +409,8 @@ body {
 @media (max-width: 480px) {
   .cloud-nav { grid-template-columns: 1fr; }
   .cloud-profile { display: none; }
+  .cloud-topbar { gap: 10px; padding-right: 14px; padding-left: 14px; }
+  .cloud-topbar h1 { font-size: 18px; }
+  .cloud-topbar-actions { gap: 0; }
+  .cloud-subject-switch { padding: 7px 9px; font-size: 12px; }
 }
