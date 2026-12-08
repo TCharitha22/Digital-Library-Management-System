@@ -8,42 +8,167 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="cloud-page">
-  <header class="cloud-header">
-    <a class="cloud-brand" href="cloud-computing.html">Cloud Computing Library</a>
-    <a class="back-link" href="index.html">← Back to subject selection</a>
-  </header>
-  <main class="cloud-main">
-    <section class="cloud-hero" aria-labelledby="cloud-title">
-      <p class="eyebrow">MBU · Learning Library</p>
-      <h1 id="cloud-title">Welcome to Cloud Computing</h1>
-      <p>Explore cloud platforms, services, and the core concepts used to build and operate modern cloud solutions.</p>
-    </section>
+  <aside class="cloud-sidebar">
+    <a class="cloud-sidebar-brand" href="#home" onclick="showCloudPage('home')">
+      <span class="cloud-sidebar-icon">CC</span>
+      <span><strong>Cloud Computing</strong><small>Digital Library</small></span>
+    </a>
 
-    <section aria-labelledby="cloud-topics-title">
-      <h2 class="cloud-section-title" id="cloud-topics-title">Explore Cloud Computing</h2>
-      <div class="cloud-topics">
-        <article class="cloud-topic">
-          <h3>Introduction to Cloud Computing</h3>
-          <p>Learn cloud fundamentals, deployment models, and the benefits of on-demand infrastructure.</p>
-        </article>
-        <article class="cloud-topic">
-          <h3>Amazon Web Services</h3>
-          <p>Explore AWS services for compute, storage, networking, and cloud application deployment.</p>
-        </article>
-        <article class="cloud-topic">
-          <h3>Microsoft Azure</h3>
-          <p>Discover Azure cloud services, platform capabilities, and common deployment options.</p>
-        </article>
-        <article class="cloud-topic">
-          <h3>Google Cloud</h3>
-          <p>Get familiar with Google Cloud infrastructure, data services, and application tools.</p>
-        </article>
-        <article class="cloud-topic">
-          <h3>Cloud Service Models</h3>
-          <p>Compare Infrastructure as a Service, Platform as a Service, and Software as a Service.</p>
-        </article>
-      </div>
-    </section>
-  </main>
+    <nav class="cloud-nav" aria-label="Cloud Computing sections">
+      <button class="cloud-nav-button active" type="button" data-page="home">⌂ <span>Home</span></button>
+      <button class="cloud-nav-button" type="button" data-page="cloud">☁ <span>Cloud Computing</span></button>
+      <button class="cloud-nav-button" type="button" data-page="subjects">▤ <span>Subjects</span></button>
+      <button class="cloud-nav-button" type="button" data-page="hackathons">⚑ <span>Hackathons</span></button>
+      <button class="cloud-nav-button" type="button" data-page="projects">⌘ <span>Projects</span></button>
+      <button class="cloud-nav-button" type="button" data-page="skills">✦ <span>Skill Learn</span></button>
+      <button class="cloud-nav-button" type="button" data-page="careers">◉ <span>Careers</span></button>
+    </nav>
+
+    <a class="cloud-back-link" href="index.html">← All subjects</a>
+  </aside>
+
+  <div class="cloud-workspace">
+    <header class="cloud-topbar">
+      <h1 id="cloudPageTitle">Home</h1>
+      <span class="cloud-profile">Cloud Learner</span>
+    </header>
+
+    <main class="cloud-content">
+      <section class="cloud-view active" id="cloud-home" aria-labelledby="cloud-home-title">
+        <div class="cloud-hero">
+          <p class="eyebrow">MBU · Cloud Learning Library</p>
+          <h2 id="cloud-home-title">Build, deploy, and scale in the cloud</h2>
+          <p>Explore cloud foundations, platforms, hands-on labs, projects, certifications, and career paths in one place.</p>
+        </div>
+        <h3 class="cloud-section-title">Quick Access</h3>
+        <div class="cloud-card-grid">
+          <button class="cloud-feature-card" type="button" onclick="showCloudPage('subjects')"><span>▤</span><strong>Subjects</strong><small>Explore cloud topics</small></button>
+          <button class="cloud-feature-card" type="button" onclick="showCloudPage('projects')"><span>⌘</span><strong>Projects</strong><small>Build portfolio work</small></button>
+          <button class="cloud-feature-card" type="button" onclick="showCloudPage('skills')"><span>✦</span><strong>Skill Learn</strong><small>Practice and certify</small></button>
+          <button class="cloud-feature-card" type="button" onclick="showCloudPage('careers')"><span>◉</span><strong>Careers</strong><small>Plan your career</small></button>
+        </div>
+      </section>
+
+      <section class="cloud-view" id="cloud-cloud" hidden>
+        <h2 class="cloud-view-title">Cloud Computing</h2>
+        <p class="cloud-view-intro">Understand the models and technologies that power modern cloud infrastructure.</p>
+        <div class="cloud-card-grid">
+          <article class="cloud-info-card"><h3>Cloud Fundamentals</h3><p>Virtualization, on-demand resources, scalability, and shared responsibility.</p></article>
+          <article class="cloud-info-card"><h3>Amazon Web Services</h3><p>Compute, storage, databases, networking, security, and serverless services.</p></article>
+          <article class="cloud-info-card"><h3>Microsoft Azure</h3><p>Azure resources, governance, identity, application services, and DevOps.</p></article>
+          <article class="cloud-info-card"><h3>Google Cloud</h3><p>Compute Engine, storage, Kubernetes, analytics, and machine learning services.</p></article>
+          <article class="cloud-info-card"><h3>Service Models</h3><p>Compare IaaS, PaaS, and SaaS with practical cloud examples.</p></article>
+          <article class="cloud-info-card"><h3>Deployment Models</h3><p>Public, private, hybrid, and multi-cloud architecture patterns.</p></article>
+        </div>
+      </section>
+
+      <section class="cloud-view" id="cloud-subjects" hidden>
+        <h2 class="cloud-view-title">Subjects</h2>
+        <p class="cloud-view-intro">Choose a core cloud area to start learning.</p>
+        <div class="cloud-card-grid">
+          <article class="cloud-info-card"><h3>Cloud Architecture</h3><p>Design highly available, secure, and cost-efficient systems.</p></article>
+          <article class="cloud-info-card"><h3>Networking</h3><p>VPCs, subnets, routing, load balancing, DNS, and VPN connections.</p></article>
+          <article class="cloud-info-card"><h3>Virtual Machines</h3><p>Provision, configure, monitor, and scale compute instances.</p></article>
+          <article class="cloud-info-card"><h3>Containers</h3><p>Docker, container registries, orchestration, and Kubernetes.</p></article>
+          <article class="cloud-info-card"><h3>Serverless</h3><p>Functions, event-driven applications, queues, and managed APIs.</p></article>
+          <article class="cloud-info-card"><h3>Security</h3><p>Identity, access control, encryption, monitoring, and compliance.</p></article>
+          <article class="cloud-info-card"><h3>DevOps</h3><p>Infrastructure as code, CI/CD pipelines, testing, and automation.</p></article>
+          <article class="cloud-info-card"><h3>Cloud Storage</h3><p>Object, block, file, archive, backup, and database storage services.</p></article>
+        </div>
+      </section>
+
+      <section class="cloud-view" id="cloud-hackathons" hidden>
+        <h2 class="cloud-view-title">Hackathons</h2>
+        <p class="cloud-view-intro">Use focused challenges to test cloud skills and collaborate with others.</p>
+        <div class="cloud-card-grid">
+          <article class="cloud-info-card"><span class="cloud-tag">Beginner</span><h3>Static Website on the Cloud</h3><p>Host a responsive website using managed storage and a global CDN.</p></article>
+          <article class="cloud-info-card"><span class="cloud-tag">Intermediate</span><h3>Serverless API Challenge</h3><p>Build an event-driven API with functions, database storage, and authentication.</p></article>
+          <article class="cloud-info-card"><span class="cloud-tag">Advanced</span><h3>Cloud Migration Sprint</h3><p>Plan and demonstrate migration of an application to a cloud environment.</p></article>
+        </div>
+      </section>
+
+      <section class="cloud-view" id="cloud-projects" hidden>
+        <h2 class="cloud-view-title">Projects</h2>
+        <p class="cloud-view-intro">Complete practical projects that can become portfolio-ready work.</p>
+        <div class="cloud-card-grid">
+          <article class="cloud-info-card"><h3>Three-Tier Web Application</h3><p>Deploy a web tier, application tier, and managed database with secure networking.</p></article>
+          <article class="cloud-info-card"><h3>Containerized Microservices</h3><p>Package services in containers and deploy them on a managed Kubernetes platform.</p></article>
+          <article class="cloud-info-card"><h3>CI/CD Pipeline</h3><p>Automate build, test, security scan, and deployment using cloud DevOps tools.</p></article>
+          <article class="cloud-info-card"><h3>Cloud Monitoring Dashboard</h3><p>Collect logs and metrics and create alerts for application performance.</p></article>
+          <article class="cloud-info-card"><h3>Infrastructure as Code</h3><p>Create repeatable environments using Terraform or cloud-native templates.</p></article>
+          <article class="cloud-info-card"><h3>Serverless Expense Tracker</h3><p>Build a secure serverless application with authentication and storage.</p></article>
+        </div>
+      </section>
+
+      <section class="cloud-view" id="cloud-skills" hidden>
+        <h2 class="cloud-view-title">Skill Learn</h2>
+        <p class="cloud-view-intro">Improve your cloud skills through guided hands-on learning and certification preparation.</p>
+
+        <h3 class="cloud-subsection-title">Hands-On</h3>
+        <div class="cloud-card-grid">
+          <article class="cloud-info-card"><h3>Virtual Machine Lab</h3><p>Create a virtual machine, configure access, and deploy a web application.</p></article>
+          <article class="cloud-info-card"><h3>Cloud Storage Lab</h3><p>Upload content, control permissions, enable versioning, and create a backup.</p></article>
+          <article class="cloud-info-card"><h3>Container Lab</h3><p>Build a container image, run it locally, and publish it to a registry.</p></article>
+          <article class="cloud-info-card"><h3>IAM Lab</h3><p>Create users and roles, apply least-privilege policies, and test access.</p></article>
+        </div>
+
+        <h3 class="cloud-subsection-title">Certifications</h3>
+        <div class="cloud-card-grid">
+          <article class="cloud-info-card"><h3>AWS Certifications</h3><p>Cloud Practitioner, Solutions Architect, Developer, and SysOps Administrator.</p></article>
+          <article class="cloud-info-card"><h3>Azure Certifications</h3><p>Fundamentals, Administrator Associate, Solutions Architect, and DevOps.</p></article>
+          <article class="cloud-info-card"><h3>Google Cloud Certifications</h3><p>Cloud Digital Leader, Associate Cloud Engineer, and Professional roles.</p></article>
+          <article class="cloud-info-card"><h3>Kubernetes Certifications</h3><p>CKA, CKAD, and CKS for container administration and security.</p></article>
+        </div>
+      </section>
+
+      <section class="cloud-view" id="cloud-careers" hidden>
+        <h2 class="cloud-view-title">Careers</h2>
+        <p class="cloud-view-intro">Explore career paths and the skills commonly used in cloud roles.</p>
+        <div class="cloud-card-grid">
+          <article class="cloud-info-card"><h3>Cloud Engineer</h3><p>Build and operate cloud infrastructure, networks, storage, and compute.</p></article>
+          <article class="cloud-info-card"><h3>Cloud Architect</h3><p>Design scalable, secure, resilient, and cost-optimized solutions.</p></article>
+          <article class="cloud-info-card"><h3>DevOps Engineer</h3><p>Automate delivery, infrastructure, monitoring, and cloud operations.</p></article>
+          <article class="cloud-info-card"><h3>Cloud Security Engineer</h3><p>Protect identities, workloads, networks, data, and compliance boundaries.</p></article>
+          <article class="cloud-info-card"><h3>Site Reliability Engineer</h3><p>Improve reliability with observability, incident response, and automation.</p></article>
+          <article class="cloud-info-card"><h3>Cloud Developer</h3><p>Develop APIs, serverless applications, containers, and distributed systems.</p></article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const cloudPageTitles = {
+      home: 'Home',
+      cloud: 'Cloud Computing',
+      subjects: 'Subjects',
+      hackathons: 'Hackathons',
+      projects: 'Projects',
+      skills: 'Skill Learn',
+      careers: 'Careers'
+    };
+
+    function showCloudPage(pageName) {
+      document.querySelectorAll('.cloud-view').forEach(section => {
+        section.hidden = section.id !== `cloud-${pageName}`;
+        section.classList.toggle('active', section.id === `cloud-${pageName}`);
+      });
+
+      document.querySelectorAll('.cloud-nav-button').forEach(button => {
+        button.classList.toggle('active', button.dataset.page === pageName);
+      });
+
+      const title = document.getElementById('cloudPageTitle');
+      if (title) title.textContent = cloudPageTitles[pageName] || 'Home';
+      if (history.replaceState) history.replaceState(null, '', `#${pageName}`);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.querySelectorAll('.cloud-nav-button').forEach(button => {
+      button.addEventListener('click', () => showCloudPage(button.dataset.page));
+    });
+
+    const initialPage = cloudPageTitles[location.hash.slice(1)] ? location.hash.slice(1) : 'home';
+    showCloudPage(initialPage);
+  </script>
 </body>
 </html>

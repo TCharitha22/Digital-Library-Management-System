@@ -201,3 +201,184 @@ body {
   .subject-copy strong { font-size: 16px; }
   .subject-copy small { font-size: 12px; }
 }
+
+.cloud-page {
+  display: grid;
+  grid-template-columns: 258px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.cloud-sidebar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  height: 100vh;
+  flex-direction: column;
+  padding: 22px 15px;
+  color: #fff;
+  background: linear-gradient(170deg, #101629, #203f69 75%, #357ca9);
+}
+
+.cloud-sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 3px 9px 20px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.cloud-sidebar-brand strong,
+.cloud-sidebar-brand small { display: block; }
+.cloud-sidebar-brand small { color: #d9eafa; }
+
+.cloud-sidebar-icon {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  place-items: center;
+  border: 1px solid #ffffff65;
+  border-radius: 14px;
+  background: #ffffff1c;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.cloud-nav { display: grid; gap: 4px; }
+
+.cloud-nav-button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 10px;
+  color: #edf7ff;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.cloud-nav-button:hover,
+.cloud-nav-button.active { color: #fff; background: #ffffff24; }
+
+.cloud-back-link {
+  margin: auto 5px 0;
+  padding: 12px;
+  border: 1px solid #ffffff30;
+  border-radius: 10px;
+  color: #d9eafa;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.cloud-back-link:hover { color: #fff; background: #ffffff12; }
+.cloud-workspace { min-width: 0; }
+
+.cloud-topbar {
+  position: sticky;
+  z-index: 3;
+  top: 0;
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px clamp(18px, 4vw, 48px);
+  border-bottom: 1px solid var(--line);
+  background: #f7f6fcf2;
+  backdrop-filter: blur(12px);
+}
+
+.cloud-topbar h1 { margin: 0; color: var(--navy); font-size: 21px; }
+
+.cloud-profile {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--navy);
+  background: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cloud-content {
+  width: min(100% - clamp(36px, 8vw, 96px), 1180px);
+  margin: 0 auto;
+  padding: 28px 0 54px;
+}
+
+.cloud-view-title { margin: 0 0 6px; color: var(--navy); font-size: 28px; }
+.cloud-view-intro { margin: 0 0 22px; color: var(--muted); }
+.cloud-subsection-title { margin: 26px 0 12px; color: var(--navy); }
+
+.cloud-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 15px;
+}
+
+.cloud-feature-card {
+  display: grid;
+  min-height: 150px;
+  align-content: space-between;
+  justify-items: start;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  color: var(--ink);
+  background: #fff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.cloud-feature-card:hover { border-color: #8fb9d7; transform: translateY(-2px); }
+.cloud-feature-card span { color: #23689a; font-size: 20px; }
+.cloud-feature-card strong { color: var(--navy); font-size: 17px; }
+.cloud-feature-card small { color: var(--muted); }
+
+.cloud-info-card {
+  min-height: 150px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 4px 18px rgba(24, 25, 58, .045);
+}
+
+.cloud-info-card h3 { margin: 0 0 7px; color: var(--navy); font-size: 17px; }
+.cloud-info-card p { margin: 0; color: var(--muted); }
+.cloud-tag {
+  display: inline-flex;
+  margin-bottom: 10px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  color: #23689a;
+  background: #e9f5fc;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+@media (max-width: 760px) {
+  .cloud-page { grid-template-columns: 1fr; }
+  .cloud-sidebar {
+    position: static;
+    height: auto;
+    padding: 12px;
+  }
+  .cloud-sidebar-brand { padding: 2px 4px 10px; }
+  .cloud-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cloud-back-link { margin: 10px 4px 0; text-align: center; }
+  .cloud-topbar { position: relative; }
+  .cloud-content { width: min(100% - 36px, 1180px); }
+}
+
+@media (max-width: 480px) {
+  .cloud-nav { grid-template-columns: 1fr; }
+  .cloud-profile { display: none; }
+}
