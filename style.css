@@ -35,18 +35,10 @@ body {
 }
 
 .selector-brand {
-  display: grid;
-  width: 58px;
-  height: 58px;
+  display: block;
+  width: min(220px, 70vw);
+  height: auto;
   margin: 0 auto 20px;
-  place-items: center;
-  border-radius: 18px;
-  color: #fff;
-  background: linear-gradient(140deg, #171b35, #7047d1);
-  box-shadow: var(--shadow);
-  font-size: 15px;
-  font-weight: 800;
-  letter-spacing: .08em;
 }
 
 .eyebrow {
